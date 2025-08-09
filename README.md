@@ -9,4 +9,4 @@
 ✅ Chat with AI using Gemini API
 ✅ Super Fast & Lightweight React App
 
-Demo link:smartbotbygayatri.netlify.app
+Demo link: smartaibotbygayatrichitikela.netlify.app
